@@ -1,0 +1,58 @@
+# === Nek5000 Outputs (The heavy stuff) ===
+*.fld*
+*.chk*
+*.sch
+*.vtu
+rs6k.est
+SESSION.NAME
+ioinfo
+
+# === Nek5000 Compilation Junk ===
+*obj/
+*.o
+# Note: Do NOT ignore *.usr or *.par files, those are your source code!
+
+# === OpenFOAM Junk ===
+processor*/
+postProcessing/
+dynamicCode/
+*.OpenFOAM
+# We usually ignore polyMesh because it can be re-generated from scripts
+constant/polyMesh/
+
+# === Executables (The compiled programs) ===
+nek5000
+genbox
+genmap
+nrs
+# Ignore any other compiled binaries you create
+*.exe
+*.out
+
+# === Python & Scripting Junk ===
+__pycache__/
+*.pyc
+.ipynb_checkp
+
+# Simulation Data (The .f00001, etc)
+*.f?????
+
+# Compilation and Executables
+obj/
+nek5000
+makefile
+# Note: Keep the 'makefile' if you want, but often it's auto-generated
+
+# Logs and Session files
+*.log
+logfile
+SESSION.NAME
+*.map
+build.log
+
+# Error files
+err*
+
+*.log*
+*.nek5000
+.state
